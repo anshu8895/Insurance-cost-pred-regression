@@ -2,3 +2,4 @@
 .~lock.*
 .ipynb_checkpoints/
 __pycache__/
+Evaluation_Report_*.txt
